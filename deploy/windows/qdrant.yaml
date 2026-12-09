@@ -1,0 +1,15 @@
+log_level: INFO
+
+storage:
+  storage_path: ./storage
+  snapshots_path: ./snapshots
+  on_disk_payload: true
+
+service:
+  host: 127.0.0.1
+  http_port: 6333
+  grpc_port: 6334
+  api_key: change-me-qdrant-api-key
+  enable_cors: false
+
+telemetry_disabled: true

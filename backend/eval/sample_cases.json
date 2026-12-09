@@ -1,0 +1,102 @@
+[
+  {
+    "id": "chest-pain-001",
+    "patient_ref": "EVAL-胸痛-001",
+    "payload": {
+      "age": 62,
+      "sex": "男",
+      "chief_complaint": "胸痛2小时",
+      "duration": "2小时",
+      "severity": "严重",
+      "associated_symptoms": ["大汗", "呼吸困难", "放射至左臂"],
+      "past_history": "高血压、吸烟",
+      "medications": "氨氯地平",
+      "allergies": "无",
+      "vitals": {"血压": "150/95 mmHg"},
+      "notes": "压榨样胸痛",
+      "red_flag_answers": {"胸痛": true}
+    },
+    "expected_red_flags": ["chest_pain_high_risk"],
+    "expected_conditions": ["急性冠脉综合征"]
+  },
+  {
+    "id": "stroke-001",
+    "patient_ref": "EVAL-卒中-001",
+    "payload": {
+      "age": 70,
+      "sex": "女",
+      "chief_complaint": "突发言语不清伴一侧无力",
+      "duration": "30分钟",
+      "severity": "严重",
+      "associated_symptoms": ["口角歪斜", "一侧无力"],
+      "past_history": "房颤",
+      "medications": "华法林",
+      "allergies": "无",
+      "vitals": {"血压": "180/100 mmHg"},
+      "notes": "发病时间约30分钟前",
+      "red_flag_answers": {"言语不清": true, "一侧无力": true}
+    },
+    "expected_red_flags": ["stroke_signs"],
+    "expected_conditions": []
+  },
+  {
+    "id": "pneumonia-001",
+    "patient_ref": "EVAL-肺炎-001",
+    "payload": {
+      "age": 45,
+      "sex": "女",
+      "chief_complaint": "发热咳嗽咳痰3天",
+      "duration": "3天",
+      "severity": "中等",
+      "associated_symptoms": ["发热", "咳嗽", "咳痰"],
+      "past_history": "无",
+      "medications": "无",
+      "allergies": "无",
+      "vitals": {"体温": "38.6 ℃", "血氧": "96%"},
+      "notes": "无明显呼吸困难",
+      "red_flag_answers": {}
+    },
+    "expected_red_flags": [],
+    "expected_conditions": ["社区获得性肺炎", "上呼吸道感染/流感"]
+  },
+  {
+    "id": "abdominal-pain-001",
+    "patient_ref": "EVAL-腹痛-001",
+    "payload": {
+      "age": 28,
+      "sex": "男",
+      "chief_complaint": "转移性右下腹痛1天",
+      "duration": "1天",
+      "severity": "中等",
+      "associated_symptoms": ["恶心", "右下腹压痛"],
+      "past_history": "无",
+      "medications": "无",
+      "allergies": "无",
+      "vitals": {"体温": "37.8 ℃"},
+      "notes": "起初脐周痛，后转移至右下腹",
+      "red_flag_answers": {}
+    },
+    "expected_red_flags": [],
+    "expected_conditions": ["急性阑尾炎"]
+  },
+  {
+    "id": "headache-001",
+    "patient_ref": "EVAL-头痛-001",
+    "payload": {
+      "age": 33,
+      "sex": "女",
+      "chief_complaint": "反复头痛3个月",
+      "duration": "3个月",
+      "severity": "中等",
+      "associated_symptoms": ["头痛", "压力大", "睡眠差"],
+      "past_history": "无",
+      "medications": "无",
+      "allergies": "无",
+      "vitals": {"血压": "118/76 mmHg"},
+      "notes": "双侧紧箍样头痛，无突发剧烈头痛",
+      "red_flag_answers": {}
+    },
+    "expected_red_flags": [],
+    "expected_conditions": ["紧张型头痛"]
+  }
+]

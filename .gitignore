@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+data/
+*.db
+*.sqlite3
+node_modules/
+dist/
+web-doctor/dist/
+web-patient/dist/
+npm-debug.log*
+*.log
+.DS_Storecodex-session-*.md
